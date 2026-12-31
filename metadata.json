@@ -1,0 +1,8 @@
+{
+  "name": "Smart Water Flow Monitor",
+  "description": "Real-time ESP32 DevKit V1 & YF-S201 water flow monitoring dashboard over Wi-Fi HTTP API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

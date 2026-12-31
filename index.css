@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #F4F7FA;
+    color: #0F172A;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+@keyframes water-flow-stream {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(200%);
+  }
+}
+
+@keyframes toast-enter {
+  0% {
+    opacity: 0;
+    transform: translateY(-8px) scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-water-stream {
+  animation: water-flow-stream 1.8s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.animate-water-stream-delayed {
+  animation: water-flow-stream 1.8s cubic-bezier(0.4, 0, 0.2, 1) 0.9s infinite;
+}
+
+.animate-toast-enter {
+  animation: toast-enter 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-water-stream,
+  .animate-water-stream-delayed,
+  .animate-toast-enter {
+    animation: none;
+  }
+}
